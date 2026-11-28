@@ -604,3 +604,13 @@
 - 미검증:공개모바일직접/물리기기,저속Fast3G·Slow3G/offline실측,새요청문구·중복내비개선. 모바일CI상호작용/캡처증거와구분. 전체제품완료아님.
 - 회고:기능검사와시각/도착약속검수가분리되지않아PC시안불일치와scope전환예고부족이누적. 같은hash상태보존·비동기스크롤좌표를새검사가놓침. 공통회귀는초기조건명시/동일프레임geometry/CTA출발값·도착범위대조를유지. 통과검사수만으로UX품질완료판정금지.
 - 다음DAY1우선순위:저속네트워크조건/시간/복구실측→문구의절대/상대의미·market탐색scope약속→detail동일back통합. 3사용자지적모두미결유지,점안내/기간위치/카드위계포함. 상태DAY3_COMPLETE,nextDAY1/다음cycle RE-20261129-02,기존기준선/증거보존. 새자동화없음.
+
+
+## 2026-11-29 · RE-20261129-02 DAY1
+- baseline0c277b1a397dc61ce3a639168b84192f9cf768dd,계획v1.0 독립검수통과,제품변경없음,nextDAY2. 열린PR없음,기존공식배포성공유지,Figma68:432정상읽기.
+- 공개PC실조작/캡처:market가격없는'이 가격대로'→explore기준동아2 15.25/신도림1년전환예고부족. detail상단뒤로/내부돌아가기동일explore결과·가격·원버튼초점복귀. 처음으로별도존재/점안내상하중복실제확인. detail서울대비→기준집대비전환은명시는있으나재해석부담후보.
+- 저속코드조사:checkedJSON/bootstrap직접fetch모두timeout없음. 기존단일cataloggate/503retry/CTA4px검사는실대역폭검증아님. 정상PC는정성조작만,PC/mobile정상·Fast3G·Slow3G·offline시간/대역폭측정전부미검증. 지원API에device/network설정없음,EPERM재시도/주입우회없음. 프로필계획Fast1.6/.75Mbps150ms,Slow.4/.4Mbps400ms;실측값아님.
+- DAY2검증계획3작은과제: N1 bootstrap본문포함공통요청20초잠정상한/자동retry0/기존수동복구/finally·stale·map정리·입력보존(현재load가수정매도가초기화가능성회귀). W1 marketCTA기준실거래대표가격/도착지역·기간·면적예고. B1 detail동일복귀통합,history/출발5route초점스크롤/depth0/AX탭유지. 계산·분류·원천정책불변.
+- 독립검수조건:20초는측정SLO아님,Slow3G정상수신을끊는지미확인하므로지연회귀/실측대기표시. timeout과본문stall수동복구·늦은응답·자금수정보존검사필수. 전체많이/조금치환은분류의보합/하락의미왜곡방지위해이번범위제외.
+- DAY3는동일조건전후/PC모바일최종캡처·전체여정·oracle/제외정책·Pages독립검증,도구제약미측정은통과금지. 3지적전부상태유지. 구조원인:화면단위검사만으로조립화면공통nav중복/전환scope약속/본문무응답누락;공통품질gate에반영.
+- 참고 https://tossads.toss.im/insights/cta 행동+답명확성채택/광고긴박감미차용, https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html 일관내비참고조회(도구응답의전문검토미완료). 기존부동산/FRED접근제한기록유지,미확인레퍼런스화면차용안함.

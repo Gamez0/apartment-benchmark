@@ -1,95 +1,69 @@
 {
-  "cycle_id": "RE-20261126-01",
-  "phase": "DAY_3_COMPLETE",
-  "baseline_revision": "f607930f4c50111c8820567d5765e5de5280b70a",
+  "cycle_id": "RE-20261129-02",
+  "phase": "DAY_1_COMPLETE",
+  "next_phase": "DAY_2",
+  "baseline_revision": "0c277b1a397dc61ce3a639168b84192f9cf768dd",
   "plan_revision": "1.0",
-  "next_phase": "DAY_1",
-  "independent_review": "passed with explicit acceptance criteria",
-  "carried_pr": {
-    "number": 6,
-    "head": "73f305be63ae24750eea15877efc92792ce12cf7",
-    "remaining_fix_attempts": 1
-  },
-  "done": [
-    "repository/Notion/Figma restored",
-    "PC public journey operated",
-    "PR6 CI and 4 viewport captures independently inspected",
-    "reference research and plan independent review",
-    "DAY2 exact head and gates independently checked; PR6 merged with expected head",
-    "DAY3 independent published PC journey and synthetic budget/move recovery verified",
-    "192 regression checks and 4 viewport captures verified",
-    "Independent Python 100752 1/3/5 history comparisons matched published catalog and CI reference"
-  ],
-  "unresolved": [
-    "public mobile direct interaction unavailable",
-    "personal budget and move calculation not exercised this DAY1",
-    "market CTA price/scope promise mismatch",
-    "explore card hierarchy emphasizes price over market excess",
-    "shortlist external investigation bridge",
-    "slow network normal/Fast3G/Slow3G/offline baseline unmeasured",
-    "plain Korean copy across relative/absolute categories",
-    "detail duplicate #flowBack/#close both call router.back",
-    "DAY1→DAY3 source count change unexplained without row-level source diff"
-  ],
-  "day2": [
-    "Verify exact PR6 head, mergeability and approval gates; merge and deploy only if passing",
-    "No new feature work; preserve official data and personal inputs separation"
-  ],
-  "day3": [
-    "Verify main Pages deployment and public PC two-column/mobile preserved, no completion without public check",
-    "Public full journey including budget/move synthetic funds and return/focus",
-    "Independent same-window BM1/3/5 oracle: dates, percent vs percentage points, sparse exclusion, estimates excluded",
-    "PC/mobile captures and regression; Pages and exclusion policies; per-item pass/fail/unverified",
-    "Retrospective, carry defects and next cycle priority"
-  ],
-  "evidence": {
-    "checks": "https://github.com/Gamez0/apartment-benchmark/actions/runs/45514962718",
-    "official": "https://github.com/Gamez0/apartment-benchmark/actions/runs/45514962599",
-    "artifact": 14976704881,
-    "figma": "https://www.figma.com/design/GmAVpUJZWWOQ1nSk9FulVG?node-id=68-432",
-    "deployment": "https://github.com/Gamez0/apartment-benchmark/actions/runs/45908259422"
-  },
-  "references": [
+  "independent_review": "passed",
+  "tasks": [
     {
-      "url": "https://tossads.toss.im/insights/cta",
-      "status": "read",
-      "adopt": "specific action and promised result",
-      "reject": "advertising urgency/rewards"
+      "id": "N1",
+      "scope": "Common request including bootstrap and body JSON with provisional 20s deadline, zero automatic retries, retain explicit manual retry",
+      "acceptance": [
+        "finally cleanup",
+        "late/stale response ignored",
+        "request map cleanup",
+        "input/touched sale and explore price preserved",
+        "body stall and timeout recovery"
+      ],
+      "limit": "20s provisional not measured SLO; slow throughput acceptance unverified"
     },
     {
-      "url": "https://rt.molit.go.kr/",
-      "status": "home read, detailed chart unverified",
-      "adopt": "property type and official transaction provenance",
-      "reject": "copying dense all-purpose navigation"
+      "id": "W1",
+      "scope": "Market CTA explicitly identifies reference apartment representative transaction price and arrival region/period/area",
+      "acceptance": [
+        "departure and destination conditions match",
+        "not personal purchasing power or listing price"
+      ]
     },
     {
-      "url": "https://hogangnono.com",
-      "status": "403 unverified"
-    },
-    {
-      "url": "https://myzipplan.com/realprice",
-      "status": "403 unverified"
-    },
-    {
-      "url": "https://fredhelp.stlouisfed.org/fred/graphs/customize-a-fred-graph/edit-data-series/apply-units-transformation-to-data/",
-      "status": "unavailable, no design claims"
+      "id": "B1",
+      "scope": "Consolidate identical detail return controls without changing history",
+      "acceptance": [
+        "market/explore/budget/move/shortlist return focus scroll state",
+        "depth0 home",
+        "duplicate removed from AX and tab"
+      ]
     }
   ],
-  "execution_revision": "dd3a566091b92a9fb83ff7d5d13a2f2596ff60d3",
-  "next_cycle_id": "RE-20261129-02",
-  "validation_revision": "dd3a566091b92a9fb83ff7d5d13a2f2596ff60d3",
-  "validation": {
-    "public_pc": "passed",
-    "emulated_mobile_ci": "passed",
-    "physical_or_public_mobile_direct": "unverified",
-    "slow_network": "unverified",
-    "raw_xml_excluded_rows": "unverified",
-    "figma_structure": "passed",
-    "figma_pixel_match": "incomplete"
-  },
-  "next_cycle_priorities": [
-    "slow network measured baseline and recovery",
-    "plain relative/absolute copy and CTA scope promises",
-    "duplicate navigation consolidation and state preservation"
-  ]
+  "done": [
+    "public PC journey and duplicate back controls observed",
+    "code/request baseline audited",
+    "independent plan review passed",
+    "Figma/reference read"
+  ],
+  "unresolved": [
+    "PC/mobile normal Fast3G Slow3G offline timings unmeasured; documented emulator API unavailable",
+    "full mobile journey direct unverified",
+    "classification-wide copy deferred to prevent relative/absolute distortion",
+    "detail comparison changes Seoul to reference-home requires further review"
+  ],
+  "next_validation": [
+    "DAY2 1-3 small tasks and independent code review; Figma first for visible changes",
+    "DAY3 identical request conditions and final captures; if real throttle unavailable mark unverified and carry",
+    "existing calculation and official raw-trade exclusion policy unchanged"
+  ],
+  "profiles": {
+    "fast3g": {
+      "download_mbps": 1.6,
+      "upload_mbps": 0.75,
+      "rtt_ms": 150
+    },
+    "slow3g": {
+      "download_mbps": 0.4,
+      "upload_mbps": 0.4,
+      "rtt_ms": 400
+    },
+    "status": "planned explicit test profiles, not measured"
+  }
 }
