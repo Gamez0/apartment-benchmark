@@ -614,3 +614,11 @@
 - 독립검수조건:20초는측정SLO아님,Slow3G정상수신을끊는지미확인하므로지연회귀/실측대기표시. timeout과본문stall수동복구·늦은응답·자금수정보존검사필수. 전체많이/조금치환은분류의보합/하락의미왜곡방지위해이번범위제외.
 - DAY3는동일조건전후/PC모바일최종캡처·전체여정·oracle/제외정책·Pages독립검증,도구제약미측정은통과금지. 3지적전부상태유지. 구조원인:화면단위검사만으로조립화면공통nav중복/전환scope약속/본문무응답누락;공통품질gate에반영.
 - 참고 https://tossads.toss.im/insights/cta 행동+답명확성채택/광고긴박감미차용, https://www.w3.org/WAI/WCAG22/Understanding/consistent-navigation.html 일관내비참고조회(도구응답의전문검토미완료). 기존부동산/FRED접근제한기록유지,미확인레퍼런스화면차용안함.
+
+
+## 2026-11-30 · RE-20261129-02 DAY2
+- N1실제초안 https://github.com/Gamez0/apartment-benchmark/pull/7 head8ae2ec07479a1a300a5b73957721e86581db4fc9. 초기/JSON본문포함각요청20초잠정상한·자동retry0·기존수동복구·timer/map정리·늦은응답/manifest세대가드·수정매도가/탐색가격보존. 전체25구/전체여정20초보장아님.
+- 제품+VM6파일,PR검사workflow에request.test추가 총7파일. 작성자신규VM+기존6suites,독립검토자신규VM+기존5suites·문법·최종diff검토통과. 기존VM4변경은Abort/timer shim,기대값완화없음. browser무응답/본문지연/수동복구·초점선택실화면미검증,실Fast/Slow/offline미측정,CI대기draft유지/미배포.
+- W1 Figma81:458모바일/81:488PC 실제생성,원본보존·합성정적표시·대표가격예시12억+도착범위·CTA명확화. B1 81:572는상세전체아닌navspecimen(공통back1/home). 별도3이미지렌더잘림없음독립확인. W1큰보조전체목록버튼경쟁한계남음,최종단일CTA완료아님.
+- W1/B1코드미구현DAY3인계. N1경합/입력유지안전검증우선으로범위집중,계산/원천정책변경없음. DAY3는PR7 CI/브라우저경계회귀를먼저완성하고독립최종판정. W1/B1작은승인계획은남은작업으로가능범위진행,미반영은완료금지.
+- Figma https://www.figma.com/design/GmAVpUJZWWOQ1nSk9FulVG?node-id=81-458 및81-488/81-572. cycle DAY2_COMPLETE→DAY3,오늘실제새공개배포없음.
