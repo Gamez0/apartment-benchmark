@@ -8,7 +8,7 @@ const unit=(key,name,district,code)=>({key,name,area:84,region:'서울',district
 const u=unit('middle|84','중구단지','중구','a'),v=unit('guro|84','구로단지','구로구','b');
 const manifest={schema:1,asOf:data.asOf,totalTrades:30,districts:[{code:'11530',name:'구로구',file:'districts/11530.json'},{code:'11140',name:'중구',file:'districts/11140.json'},...Array.from({length:23},(_,i)=>({code:'test'+i,name:'합성'+i,file:'districts/test'+i+'.json'}))]};
 let requests=[],responses={'seoul/manifest.json':manifest,'seoul/districts/11530.json':{asOf:data.asOf,code:'11530',units:[v]},'seoul/districts/11140.json':{asOf:data.asOf,code:'11140',units:[u]},['seoul/'+u.file]:{asOf:data.asOf,key:u.key,rows:rows(6)}};
-const context={document:{getElementById:el},fetch:()=>new Promise(()=>{}),Engine:E,console,dataFixture:data};vm.createContext(context);vm.runInContext(fs.readFileSync('site/app.js','utf8'),context);vm.runInContext('load(dataFixture)',context);
+const context={AbortController,setTimeout(){return 0},clearTimeout(){},document:{getElementById:el},fetch:()=>new Promise(()=>{}),Engine:E,console,dataFixture:data};vm.createContext(context);vm.runInContext(fs.readFileSync('site/app.js','utf8'),context);vm.runInContext('load(dataFixture)',context);
 context.fetch=async url=>{requests.push(url);return {ok:!!responses[url],json:async()=>structuredClone(responses[url])}};
 (async()=>{
  await vm.runInContext('initSeoul()',context);assert.ok(!requests.some(x=>x.startsWith('seoul/units')));assert.ok(vm.runInContext('groups().every(g=>g.district==="구로구")',context));

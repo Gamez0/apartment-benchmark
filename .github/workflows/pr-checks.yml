@@ -25,6 +25,7 @@ jobs:
       - run: node tests/app.test.cjs
       - run: node tests/comparison.test.cjs
       - run: node tests/explore.test.cjs
+      - run: node tests/request.test.cjs
       - run: node tests/seoul.test.cjs
       - run: python tests/finance.audit.py
       - run: node --check site/app.js
