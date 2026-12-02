@@ -622,3 +622,11 @@
 - W1 Figma81:458모바일/81:488PC 실제생성,원본보존·합성정적표시·대표가격예시12억+도착범위·CTA명확화. B1 81:572는상세전체아닌navspecimen(공통back1/home). 별도3이미지렌더잘림없음독립확인. W1큰보조전체목록버튼경쟁한계남음,최종단일CTA완료아님.
 - W1/B1코드미구현DAY3인계. N1경합/입력유지안전검증우선으로범위집중,계산/원천정책변경없음. DAY3는PR7 CI/브라우저경계회귀를먼저완성하고독립최종판정. W1/B1작은승인계획은남은작업으로가능범위진행,미반영은완료금지.
 - Figma https://www.figma.com/design/GmAVpUJZWWOQ1nSk9FulVG?node-id=81-458 및81-488/81-572. cycle DAY2_COMPLETE→DAY3,오늘실제새공개배포없음.
+
+
+## 2026-12-03 · RE-20261129-02 DAY3 재개·미완료
+- 날짜단계전환하지않고DAY2_COMPLETE에서재개. PR7head8ae2ec의합성46321153528/job141529412306 18passed10.3s/requestVM통과. 공식46321153532/job141529334494는수집step18 API response code unknown,원천감사/전체browser skipped. 독립로그확인,원인을인증/쿼터/일시중하나로추정하지않음. collector/캐시/제외기준완화없음.
+- 실제새산출물 PR7commitc3d50f49cd7a637451cff69d17b32a96eeb5f6a5: localhost127.0.0.1동적포트stream을이용한header미수신/본문'{'미완료2case×PC320390=6검사,20,001ms fakeclock/자동retry0/명시retry/입력·route/source/ID보존검사. finally연결·서버종료. PRchecks대상추가. 제품코드추가변경없음.
+- 작성자·독립검토자문법/정적검토통과,실browser/최종캡처CI대기. abort무시late응답방어는기존VM근거이지새browsercase로보장하지않음. catalog/detail지연·모든선택초점·실Fast/Slow/offline미검증.
+- Figma81:458정상읽기,원본유지. W1/B1코드미반영. 아직병합/공개배포없고cycle완료아님. 상태DAY3_IN_PROGRESS,nextDAY3로저장.
+- 다음담당검증자:새CI/6경계이미지독립확인→수집정상·전체감사·회귀대조후병합판단. 실패최대2회수정,외부수집같은오류반복시진단분리/공개오류코드안전기록계획,비밀키로그금지. 남은W1/B1별도승인범위작업·최종전체회고전다음cycle전환금지.

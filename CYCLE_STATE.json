@@ -1,6 +1,6 @@
 {
   "cycle_id": "RE-20261129-02",
-  "phase": "DAY_2_COMPLETE",
+  "phase": "DAY_3_IN_PROGRESS",
   "next_phase": "DAY_3",
   "baseline_revision": "0c277b1a397dc61ce3a639168b84192f9cf768dd",
   "plan_revision": "1.0",
@@ -68,8 +68,8 @@
   },
   "execution": {
     "pr": 7,
-    "head": "8ae2ec07479a1a300a5b73957721e86581db4fc9",
-    "status": "draft CI/browser verification pending",
+    "head": "c3d50f49cd7a637451cff69d17b32a96eeb5f6a5",
+    "status": "draft: official collection failure; new browser boundary CI pending",
     "figma": [
       "81:458",
       "81:488",
@@ -80,9 +80,10 @@
       "W1/B1 static Figma created and independently rendered"
     ],
     "unfinished": [
-      "W1/B1 code not implemented",
-      "browser timeout/body stall and manual recovery/focus/select tests missing",
-      "actual network profiles unmeasured"
+      "official collection/audit/full regression pending",
+      "new header/body browser cases unexecuted",
+      "W1/B1 code unimplemented",
+      "real network profiles and full focus/select recovery unmeasured"
     ]
   }
 }
