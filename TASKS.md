@@ -630,3 +630,11 @@
 - 작성자·독립검토자문법/정적검토통과,실browser/최종캡처CI대기. abort무시late응답방어는기존VM근거이지새browsercase로보장하지않음. catalog/detail지연·모든선택초점·실Fast/Slow/offline미검증.
 - Figma81:458정상읽기,원본유지. W1/B1코드미반영. 아직병합/공개배포없고cycle완료아님. 상태DAY3_IN_PROGRESS,nextDAY3로저장.
 - 다음담당검증자:새CI/6경계이미지독립확인→수집정상·전체감사·회귀대조후병합판단. 실패최대2회수정,외부수집같은오류반복시진단분리/공개오류코드안전기록계획,비밀키로그금지. 남은W1/B1별도승인범위작업·최종전체회고전다음cycle전환금지.
+
+
+## 2026-12-04 · DAY3 N1 병합·W1 초안
+- PR7headc3d50f49독립검증:official46991717736/job143860189128 198passed4.7m,checks46991717723/job143860189115 24passed12.3s/requestVM. artifact15664698092 header/body×PC320390 timeout/recovered12PNG직접확인,안내/수동retry/수정9.5·13.75유지/잘림없음. perrequest20초합성시계,실대역폭성능/전체요청경로/실기검증아님.
+- 최신gate/ready mergeabletrue/expectedhead로PR7병합 mainaff3b13f501413136b88dba65304be76b8aab227. 배포47224060745/job144673553069 success198passed3.0m/PagesReported success별도로그확인. 공개재시도실조작은미검증. 관측2026-07-31 거래825898/단지33591/비교134364로이전보다+86/+7/+28,행별대조없이원인추정안함.
+- 실제새W1 https://github.com/Gamez0/apartment-benchmark/pull/8 draft2488df32e22909dd3fa7f14336b23a9af9da4698,N1merge기준4파일. market기준실거래대표가격/도착scope동적예고,explore같은조건,수정가격·빈값보존/CTA분기. 합성예시값공개없음. VM/문법통과,독립diff/브라우저/CI/실렌더대기,미배포.
+- Figma81:572정상읽기와기존W1 81:458/488설계근거,시안보존. B1미구현/실Fast3GSlow3Goffline미측정. 같은collectorunknown원인은이번수집정상화로해소됐다고단정하지않고재발조건별기록.
+- 다음담당:PR8독립검증·CI·PC모바일상태/가격scope예고/수정값회귀확인→승인gate후병합. N1공개조작·B1상세복귀통합·최종회고미완료이므로cycle DAY3_IN_PROGRESS유지. 자동화종료/다음cycle전환없음.

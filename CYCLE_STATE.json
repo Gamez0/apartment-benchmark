@@ -69,7 +69,7 @@
   "execution": {
     "pr": 7,
     "head": "c3d50f49cd7a637451cff69d17b32a96eeb5f6a5",
-    "status": "draft: official collection failure; new browser boundary CI pending",
+    "status": "N1 merged; W1 draft PR8; B1 unimplemented",
     "figma": [
       "81:458",
       "81:488",
@@ -80,10 +80,13 @@
       "W1/B1 static Figma created and independently rendered"
     ],
     "unfinished": [
-      "official collection/audit/full regression pending",
-      "new header/body browser cases unexecuted",
-      "W1/B1 code unimplemented",
-      "real network profiles and full focus/select recovery unmeasured"
-    ]
+      "N1 public recovery interaction unverified",
+      "W1 browser/render/CI verification pending",
+      "B1 duplicate navigation unimplemented",
+      "real network profile measurements pending"
+    ],
+    "n1_merge": "aff3b13f501413136b88dba65304be76b8aab227",
+    "w1_pr": 8,
+    "w1_head": "2488df32e22909dd3fa7f14336b23a9af9da4698"
   }
 }
