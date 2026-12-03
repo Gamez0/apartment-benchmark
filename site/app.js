@@ -26,6 +26,19 @@ function syncExploreDefault(price){
  if(!explorePriceEdited)$('explorePrice').value=price>0?price.toFixed(2):'';
  $('explorePriceBasis').textContent=explorePriceEdited?'직접 정한 탐색 가격이에요. 실제 구매 예산과는 달라요.':price>0?baselineTitle()+' 실거래 대표가격으로 시작해요. 금액은 바꿀 수 있어요.':'기준 아파트의 현재 거래가 부족해요. 둘러볼 가격을 직접 입력하거나 내 자금으로 예산을 설정하세요.';
  $('exploreCalculate').disabled=!scopeReady;
+ syncExploreHandoff();
+}
+
+// The market CTA previews the actual discovery state; it never implies buying power.
+function syncExploreHandoff(){
+ let price=null;if(data){const current=Engine.compare(baselineRows(),data.asOf,+$('period').value).current;if(current.count>=3)price=current.price;}
+ const scope=scopeTitle()+' · '+$('period').value+'년 · '+($('areaScope').value==='all'?'전체 면적':'전용 75~95㎡');
+ $('marketExploreReference').textContent=price>0?baselineTitle()+' 실거래 대표가격 '+price.toFixed(2)+'억':baselineTitle()+' 현재 거래 부족 · 기준가격을 넣지 않았어요.';
+ $('marketExploreScope').textContent=scope;$('exploreScope').textContent=scope;
+ const raw=$('explorePrice').value.trim(),edited=explorePriceEdited,valid=raw!==''&&Number.isFinite(+raw)&&+raw>0;
+ $('marketExploreEdited').hidden=!edited;
+ $('marketExploreEdited').textContent=edited?(valid?'수정한 탐색 상한 '+(+raw).toFixed(2)+'억으로 이어가요.':'탐색 가격을 다시 입력해주세요.'):'';
+ $('openPurchase').textContent=edited?(valid?'정한 가격으로 다시 찾아보기 →':'탐색 가격 다시 정하기 →'):price>0?'기준 아파트 가격으로 찾아보기 →':'가격을 정해 찾아보기 →';
 }
 
 function clearSwitchResult(message='조건이 바뀌었습니다. 후보를 다시 확인하세요.'){

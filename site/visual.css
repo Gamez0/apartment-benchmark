@@ -264,3 +264,9 @@ h1,h2,h3,.flow-panel>summary{word-break:keep-all;text-wrap:balance}
  .explore-next p{margin:0 0 24px}
  .explore-next p:last-child{margin-bottom:0}
 }
+
+/* The next action states its reference price and arrival scope before navigation. */
+.market-explore-next>.meta{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.market-explore-next>#marketExploreEdited{margin-top:4px}
+.market-explore-next>#openPurchase{margin-top:12px}
+#exploreScope{font-size:13px;color:var(--muted)}
