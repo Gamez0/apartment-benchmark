@@ -38,7 +38,9 @@ function syncExploreHandoff(){
  const raw=$('explorePrice').value.trim(),edited=explorePriceEdited,valid=raw!==''&&Number.isFinite(+raw)&&+raw>0;
  $('marketExploreEdited').hidden=!edited;
  $('marketExploreEdited').textContent=edited?(valid?'수정한 탐색 상한 '+(+raw).toFixed(2)+'억으로 이어가요.':'탐색 가격을 다시 입력해주세요.'):'';
- $('openPurchase').textContent=edited?(valid?'정한 가격으로 다시 찾아보기 →':'탐색 가격 다시 정하기 →'):price>0?'기준 아파트 가격으로 찾아보기 →':'가격을 정해 찾아보기 →';
+ const label=edited?(valid?'정한 가격으로 다시 찾아보기 →':'탐색 가격 다시 정하기 →'):price>0?'기준 아파트 가격으로 찾아보기 →':'가격을 정해 찾아보기 →';
+ // Keep the tap target's text node intact when a late catalog render repeats this label.
+ if($('openPurchase').textContent!==label)$('openPurchase').textContent=label;
 }
 
 function clearSwitchResult(message='조건이 바뀌었습니다. 후보를 다시 확인하세요.'){
