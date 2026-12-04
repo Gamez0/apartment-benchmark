@@ -82,3 +82,19 @@ test('SYNTHETIC: price discovery uses two desktop columns and a focused mobile c
   expect(await page.locator('html').evaluate(e=>e.scrollWidth>e.clientWidth)).toBe(false);
  }
 });
+
+
+test('SYNTHETIC: market price promise matches the arrival scope and preserves edited or missing prices',async({page},info)=>{
+ const assertIsolated=await fixture(page);await page.goto('/#/market');await expect(page.locator('#marketRankStatus')).toHaveAttribute('data-ready','true');await assertIsolated();
+ await expect(page.locator('#marketExploreReference')).toHaveText('동아2차 실거래 대표가격 10.00억');await expect(page.locator('#openPurchase')).toHaveText('기준 아파트 가격으로 찾아보기 →');
+ await page.locator('#marketRankPeriod').selectOption('3');await page.locator('#marketRankSettings > summary').click();await page.locator('#marketRankArea').selectOption('all');
+ const scope=await page.locator('#marketExploreScope').textContent();expect(scope).toContain('구로구 신도림동 · 3년 · 전체 면적');
+ // Exercise a render between pointerdown and click, without forced activation or retries.
+ // Reassigning identical text used to replace the tap target's text node unnecessarily.
+ await page.locator('#openPurchase').evaluate(el=>{const text=el.firstChild;el.addEventListener('pointerdown',()=>{render();el.dataset.qaSameText=String(el.firstChild===text);},{once:true});});
+ await page.locator('#openPurchase').click();await expect(page).toHaveURL(/#\/explore$/);await expect(page.locator('#openPurchase')).toHaveAttribute('data-qa-same-text','true');await expect(page.locator('#exploreScope')).toHaveText(scope);await expect(page.locator('#explorePrice')).toHaveValue('10.00');
+ await page.locator('#explorePrice').fill('9.5');await page.locator('#flowBack').click();await expect(page).toHaveURL(/#\/market$/);await expect(page.locator('#marketExploreReference')).toContainText('10.00억');await expect(page.locator('#marketExploreEdited')).toContainText('9.50억');await expect(page.locator('#openPurchase')).toHaveText('정한 가격으로 다시 찾아보기 →');await page.locator('#openPurchase').click();await expect(page).toHaveURL(/#\/explore$/);await expect(page.locator('#explorePrice')).toHaveValue('9.5');await expect(page.locator('#exploreScope')).toHaveText(scope);
+ await page.locator('#explorePrice').fill('');await page.locator('#flowBack').click();await expect(page.locator('#openPurchase')).toHaveText('탐색 가격 다시 정하기 →');await page.locator('#openPurchase').click();await expect(page).toHaveURL(/#\/explore$/);await expect(page.locator('#explorePrice')).toHaveValue('');
+ const assertSparse=await fixture(page,{sparse:true});await page.goto('/#/market');await page.reload();await expect(page.locator('#marketRankStatus')).toHaveAttribute('data-ready','true');await assertSparse();await expect(page.locator('#marketExploreReference')).toContainText('거래 부족');await expect(page.locator('#openPurchase')).toHaveText('가격을 정해 찾아보기 →');const sparseScope=await page.locator('#marketExploreScope').textContent();await page.locator('#openPurchase').click();await expect(page).toHaveURL(/#\/explore$/);await expect(page.locator('#explorePrice')).toHaveValue('');await expect(page.locator('#exploreScope')).toHaveText(sparseScope);await expect(page.locator('#buyOwn')).toHaveValue('');await expect(page.locator('#buyLoan')).toHaveValue('');
+ expect(await page.locator('html').evaluate(e=>e.scrollWidth>e.clientWidth)).toBe(false);await page.screenshot({path:'test-results/SYNTHETIC-market-handoff-'+info.project.name+'.png',fullPage:true});
+});
