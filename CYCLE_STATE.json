@@ -69,7 +69,7 @@
   "execution": {
     "pr": 7,
     "head": "c3d50f49cd7a637451cff69d17b32a96eeb5f6a5",
-    "status": "N1 merged; W1 draft PR8; B1 unimplemented",
+    "status": "N1 public normal route verified; W1 fix 1 CI pending; B1 not implemented",
     "figma": [
       "81:458",
       "81:488",
@@ -87,6 +87,7 @@
     ],
     "n1_merge": "aff3b13f501413136b88dba65304be76b8aab227",
     "w1_pr": 8,
-    "w1_head": "2488df32e22909dd3fa7f14336b23a9af9da4698"
+    "w1_head": "51efb46deb26e0f25525aedef9b914beae9b1da6",
+    "w1_fix_attempts": 1
   }
 }

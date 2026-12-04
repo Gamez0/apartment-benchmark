@@ -638,3 +638,11 @@
 - 실제새W1 https://github.com/Gamez0/apartment-benchmark/pull/8 draft2488df32e22909dd3fa7f14336b23a9af9da4698,N1merge기준4파일. market기준실거래대표가격/도착scope동적예고,explore같은조건,수정가격·빈값보존/CTA분기. 합성예시값공개없음. VM/문법통과,독립diff/브라우저/CI/실렌더대기,미배포.
 - Figma81:572정상읽기와기존W1 81:458/488설계근거,시안보존. B1미구현/실Fast3GSlow3Goffline미측정. 같은collectorunknown원인은이번수집정상화로해소됐다고단정하지않고재발조건별기록.
 - 다음담당:PR8독립검증·CI·PC모바일상태/가격scope예고/수정값회귀확인→승인gate후병합. N1공개조작·B1상세복귀통합·최종회고미완료이므로cycle DAY3_IN_PROGRESS유지. 자동화종료/다음cycle전환없음.
+
+
+## 2026-12-05 · DAY3 PR8 수정1·공개N1 정상확인
+- PR8head2488df32:checks47225479060/job144678528499 24passed,official47225479104/job144678528851 197pass1fail(WebKit390 disclosure). 독립로그확인,trace15783828646 CTA누를때market20/25→렌더뒤에도market유지. 신규W1 textContent동문구재대입의텍스트노드교체가원인후보,단정않음.
+- 실제수정1 51efb46deb26e0f25525aedef9b914beae9b1da6 PR8 3파일:동문구DOM쓰기no-op가드+VM0쓰기계약,신규browser1시나리오×3환경 동적실가격/출발도착기간면적동일/edited9.5·빈값보존/부족자료임의값없음/개인자금분리/pointerdown렌더중노드동일·일반click도착검사. 시간확대/force/기대완화없음. 작성자·독립검토자diff/VM/문법통과,CI대기/미병합·미배포.
+- 신규스크린샷은마지막sparse상태뿐이므로일반market긴CTA/예고추가의위치안정·가독성전체검증대체못함. 다음검증자는최종CI/정상market·edited·sparsePC320390이미지와Figma81:458대조.
+- 별도공개PC N1정상여정home→market→explore15.25→개인budget빈값→합성10/0→10억빈후보→뒤로explore값/원링크초점→budget입력/결과유지 실제이미지·AX확인. 공개CTA는구문구로W1미반영구분. 20초실발화/실대역폭/모바일직접은미검증.
+- Figma81:458정상읽기/시안보존. B1미구현·실저속측정미결. DAY3_IN_PROGRESS유지,수정1회사용/동일실패잔여1회. 원인과증거없는완료판정/다음cycle이행금지.
