@@ -646,3 +646,11 @@
 - 신규스크린샷은마지막sparse상태뿐이므로일반market긴CTA/예고추가의위치안정·가독성전체검증대체못함. 다음검증자는최종CI/정상market·edited·sparsePC320390이미지와Figma81:458대조.
 - 별도공개PC N1정상여정home→market→explore15.25→개인budget빈값→합성10/0→10억빈후보→뒤로explore값/원링크초점→budget입력/결과유지 실제이미지·AX확인. 공개CTA는구문구로W1미반영구분. 20초실발화/실대역폭/모바일직접은미검증.
 - Figma81:458정상읽기/시안보존. B1미구현·실저속측정미결. DAY3_IN_PROGRESS유지,수정1회사용/동일실패잔여1회. 원인과증거없는완료판정/다음cycle이행금지.
+
+
+## 2026-12-06 · DAY3 W1 검증·병합
+- PR8정확head51efb46deb26e0f25525aedef9b914beae9b1da6:checks47443831494/job145428093797 27passed20.8s,official47443831368/job145428093522 201passed3.8m. 새가격/scope/edited/sparse/pointerdownrender계약3환경통과,선행WebKit실패재발없음.
+- 별도검증자artifact15899312119 일반marketPC3203903이미지직접확인:실대표15.25+구동/1년/75~95가CTA직전,의미일치/가로잘림없음. 320CTA단어중간줄바꿈('찾아보'/'기')후속가독성미결. 최종디자인품질완료아님.
+- ready최신mergeabletrue/expectedhead확인PR8병합 main132d34146e8fc35d03bca9529eb62389a3c42003. 배포 https://github.com/Gamez0/apartment-benchmark/actions/runs/47580372266 진행중,공개반영/직접조작미검증. Figma81:458정상읽기/시안보존.
+- B1독립실행계획축소:제품은indexclose hidden+scoped hiddenCSS보호,onclick/DOMid/history보존으로app수정안함. 기존browser14파일20closeclick을공통flowBack으로이동해기대초점/선택/스크롤검사유지,move원버튼초점보강. 새5source+depth0home/AX·tab중복없음matrix. 이번B1제품작성없음,다음실행우선.
+- 상태DAY3_IN_PROGRESS유지. 미결B1/공개W1/320가독성/실저속측정은완료처리않음. 수집·계산·개인정보원칙변경없음. 같은조건최종회고전다음cycle전환없음.

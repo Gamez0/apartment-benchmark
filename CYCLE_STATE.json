@@ -80,14 +80,16 @@
       "W1/B1 static Figma created and independently rendered"
     ],
     "unfinished": [
-      "N1 public recovery interaction unverified",
-      "W1 browser/render/CI verification pending",
-      "B1 duplicate navigation unimplemented",
+      "W1 public deployed interaction pending",
+      "B1 duplicate detail back unimplemented",
+      "320px CTA word-wrap readability",
       "real network profile measurements pending"
     ],
     "n1_merge": "aff3b13f501413136b88dba65304be76b8aab227",
     "w1_pr": 8,
     "w1_head": "51efb46deb26e0f25525aedef9b914beae9b1da6",
-    "w1_fix_attempts": 1
+    "w1_fix_attempts": 1,
+    "w1_merge": "132d34146e8fc35d03bca9529eb62389a3c42003",
+    "w1_status": "merged deployment/public QA pending"
   }
 }
